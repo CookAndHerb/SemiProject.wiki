@@ -175,6 +175,7 @@ board_hit	number not null,
 board_date	date default sysdate not null,
 password	varchar2(200) not null,
 ref NUMBER,
+re_step NUMBER,
 re_level NUMBER,
 readcount NUMBER
 );
