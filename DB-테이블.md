@@ -168,7 +168,7 @@ NOCACHE;
 <pre><code>
 -- 익명 게시판 테이블
 CREATE TABLE A_BOARD (
-board_no	number	primary key,
+board_num	number	primary key,
 board_title	varchar2(100) not null,
 board_content	varchar2(3000) not null,
 board_hit	number not null,
