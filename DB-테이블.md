@@ -167,13 +167,16 @@ NOCACHE;
 ## 채원 : 자유게시판2 (회원, 비회원 모두작성 가능) A_BOARD
 <pre><code>
 -- 익명 게시판 테이블
-CREATE TABLE `A_BOARD` (
-	`board_no`	number	NOT NULL,
-	`board_title`	varchar2(100)	NULL,
-	`board_content`	varchar2(3000)	NULL,
-	`board_hit`	number	NULL,
-	`board_date`	date	NULL,
-	`password`	varchar2(200)	NULL
+CREATE TABLE A_BOARD (
+	board_no	number	NOT NULL,
+	board_title	varchar2(100)	NULL,
+	board_content	varchar2(3000)	NULL,
+	board_hit	number	NULL,
+	board_date	date	NULL,
+	password	varchar2(200)	NULL,
+    ref NUMBER,
+    re_level NUMBER,
+    readcount NUMBER
 );
 -- 시퀀스 생성
 CREATE SEQUENCE A_BOARD_SEQ
