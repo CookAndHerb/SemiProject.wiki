@@ -173,7 +173,6 @@ CREATE TABLE A_BOARD (
 board_num	number	primary key,
 board_title	varchar2(100) not null,
 board_content	varchar2(3000) not null,
-board_hit	number not null,
 board_date	date default sysdate not null,
 password	varchar2(200) not null,
 ref NUMBER,
