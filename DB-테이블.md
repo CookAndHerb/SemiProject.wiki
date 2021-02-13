@@ -443,16 +443,17 @@ NOCACHE;
 
 ## 채원 : 자유게시판2 (회원, 비회원 모두작성 가능) A_BOARD
 <pre><code>
-CREATE TABLE A_BOARD (
-board_num	number	primary key,
-board_title	varchar2(100) not null,
-password	varchar2(200) not null,
-board_content	varchar2(3000) not null,
-board_date	date default sysdate not null,
-ref NUMBER,
-re_step NUMBER,
-re_level NUMBER,
-readcount NUMBER
+-- Q&A 게시판 테이블
+CREATE TABLE A_BOARD(
+    BOARD_NUM NUMBER PRIMARY KEY,
+    BOARD_TITLE VARCHAR2(100) NOT NULL,
+    PASSWORD VARCHAR2(200) NOT NULL,
+    BOARD_CONTENT VARCHAR2(3000) NOT NULL,
+    BOARD_DATE DATE DEFAULT SYSDATE NOT NULL,
+    REF NUMBER,
+    RE_STEP NUMBER,
+    RE_LEVEL NUMBER,
+    READCOUNT NUMBER
 );
 
 CREATE SEQUENCE A_BOARD_SEQ
