@@ -392,7 +392,7 @@ INSERT INTO R_BOARD VALUES(4,R_BOARD_SEQ.NEXTVAL, '참치 비빔밥' ,'1. 팬에
 4. 김 위에 만들어 놓았던 양념을 얹은 후 계란후라이를 얹는다.
 
 5. 완성 ! ',  
-'유자에이드', null  ,'21/02/07' , '참치비빔밥.png', '참치비빔밥png' , '/upload');
+'유자에이드', null  ,'21/02/07' , '참치비빔밥.png', '참치비빔밥.png' , '/upload');
 
 
 
