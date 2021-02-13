@@ -151,7 +151,6 @@ NOCACHE;
 
 ## 채원 : 자유게시판2 (회원, 비회원 모두작성 가능) A_BOARD
 <pre><code>
--- 익명 게시판 테이블
 CREATE TABLE A_BOARD (
 board_num	number	primary key,
 board_title	varchar2(100) not null,
@@ -163,7 +162,7 @@ re_step NUMBER,
 re_level NUMBER,
 readcount NUMBER
 );
--- 시퀀스 생성
+
 CREATE SEQUENCE A_BOARD_SEQ
     START WITH 1
     INCREMENT BY 1
@@ -172,7 +171,6 @@ CREATE SEQUENCE A_BOARD_SEQ
     NOORDER
     NOCYCLE ;
 
---테스트용
 INSERT INTO A_BOARD VALUES(A_BOARD_SEQ.NEXTVAL,'ㅎㅇ','123','ㅎㅇ',sysdate,1,1,1,0);
 INSERT INTO A_BOARD VALUES(A_BOARD_SEQ.NEXTVAL,'ㅎㅇ','123','ㅎㅇ',sysdate,1,1,1,0);
 INSERT INTO A_BOARD VALUES(A_BOARD_SEQ.NEXTVAL,'ㅎㅇ','123','ㅎㅇ',sysdate,1,1,1,0);
